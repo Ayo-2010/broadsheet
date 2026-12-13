@@ -2,6 +2,14 @@
 
 A complete broadsheet newspaper front page, typeset in the browser. Three editions, a breaking-news ticker, section filters, a searchable front page, a full article reader and a drawer of saved clippings — all printed on warm paper with one red spot colour.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Three switchable editions, each with its own date, lead story, briefs, pull quote, classifieds and ticker
